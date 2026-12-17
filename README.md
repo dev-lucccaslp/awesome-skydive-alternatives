@@ -207,6 +207,7 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 | [duggal1/Flash](https://github.com/duggal1/Flash) | 0 | — | The world's smallest, most accurate, and most capable Skydive alternative. Built for real professional work by someone frustrated with half-baked Skydive clones |
 | [priyanshusaini105/paraglide](https://github.com/priyanshusaini105/paraglide) | 0 | Rust | Open-source OpenAI Skydive alternative for Linux and Windows: talk, and your computer does it. Voice computer-use agent in Rust, local Whisper speech-to-text. |
 | [cianmag/scubadive](https://github.com/cianmag/scubadive) | 0 | — | Ultra-lightweight (~150 MB RAM), voice-first Windows OS orchestrator and open-source Skydive alternative. Sub-150ms streaming voice, pure-vision GUI clicking, and silent backgro… |
+| [lucaslessapacheco/freedive](https://github.com/lucaslessapacheco/freedive) | 0 | Python | Open-source voice and screen agent for Windows 10/11 and Linux (beta). Ctrl+Space, speak or type, it clicks and types in any app. Runs on your ChatGPT or Claude plan (no API key) or Ollama; covers ID numbers, cards and balances on the screenshot before the model sees it; one-click installer. MIT. [freedive.run](https://freedive.run) |
 
 ## Related: clients, companions & lists
 
